@@ -1,0 +1,12 @@
+// Building
+{
+    "name":"Martyrs' Tomb",
+    "uniqueTo":"Ligue des Morts",
+    "replaces":"Shrine",
+    "cost":50,
+    "maintenance":1,
+    "faith":2,
+    "uniques":[
+        "[+10]% Production when constructing military units [in this city]"
+    ]
+}

@@ -1,0 +1,21 @@
+{
+"name":"[Area][Midgard]",
+"leaderName":"siguror",
+"innerColor":[255,211,211],
+ "outerColor":[160,0,0],
+"adjective":["human"],
+"startBias": ["plain"],
+"preferredVictoryType": "war",
+"startIntroPart1": "I am Sigurd, Dragonslayer. Children of Midgard, stand tall in this troubled age. With mortal flesh and blood, we strive for an immortal destiny.",
+"startIntroPart2": "War draws near, fate lies ahead. All who stand with me shall be my kin; all who defend their home shall be the glory of Midgard.",
+"introduction": "I am Sigurd, leader of humanity in Midgard. We survive, advance, and fight for victory between the gods and the giants.",
+"neutralHello": "May the shade of Yggdrasil protect us both. If you mean no harm, we may walk in peace.",
+"hateHello": "Your ambition is as greedy as a dragon's. Do not force me to wield my dragonslayer's blade once more.",
+"declaringWar": "You have trampled the mortal homeland and angered the will of Midgard. I, Sigurd, hereby declare war upon you!",
+"attacked": "War has come to our gates! Warriors of Midgard, take up arms and fight for your home!",
+"defeated": "...I have fallen. But Midgard shall not perish. The flame of humanity shall burn again from the ashes.",
+"tradeRequest": "I bring the sincerity of Midgard. Let us trade for peace, and coexist through mutual benefit.",
+"uniques": ["[100]% Production when constructing [Courthouse] [in all cities]"
+"[-50]% Maintenance cost for [Military] units"],
+"cities":["Askheim","Emblastead","Volsung","Helgiaborg","Ragnarshold","Berserkerstead","Frostwind","Ironspire", "Seafarer's Rest","Brynhildr's Watch", "Dragon's Bane", "Yggdrasil's Shade", "Stormhold", "Thunderpeak","Wolfholm","Eaglewatch","Stonehall", "Goldenshore", "Northwatch", "Warrior's Rest","Hero's Keep","Fate's End","Highgard", "Blackiron Keep","Whitewood","Skaldheim", "Kingsguard", "Falcon's Perch","Crimson Shore","Ashen Fort","Grimhold","Ironvein","Hearthome","Ravenhold","Swordfall", "Oathguard","Frosthold", "Sunhold","Mistveil","Stonewatch","Dreadkeep", "Hammerfall","Valkyrie's Rest", "Wyrm's Fall","Cliffguard", "Ashwood","Brightshield", "Grayspire","Windhelm","Oakenshield"]
+}

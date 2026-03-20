@@ -1,0 +1,15 @@
+// Unit
+{
+    "name":"Templar Guard",
+    "replaces":"Longswordsman",
+    "unitType":"Melee",
+    "uniqueTo":"[Area][Midgard]",
+    "cost":120,
+    "strength":24,
+    "movement":2,
+    "upgradesTo":"Musketman",
+    "promotions":[],
+    "uniques":[
+        "Can only be built in the capital city"
+    ]
+}
